@@ -37,23 +37,6 @@ python main.py
 4. See whether you win, lose, or tie.
 5. Type "yes" to play again or "no" to exit.
 
-📜 Game Rules
-
-Your Choice| Opponent's Choice| Result
-Rock| Scissor| Win
-Rock| Paper| Lose
-Paper| Rock| Win
-Paper| Scissor| Lose
-Scissor| Paper| Win
-Scissor| Rock| Lose
-Same Choice| Same Choice| Tie
-
-📁 Project Structure
-
-rock-paper-scissor/
-│
-├── main.py
-└── README.md
 
 🧠 Python Concepts Used
 
