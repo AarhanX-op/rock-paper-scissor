@@ -1,80 +1,76 @@
-✊ Rock, Paper, Scissors ✋
+✊ Rock Paper Scissors
 
-A simple Rock, Paper, Scissors game built with Python 3. Play against the computer, which randomly chooses rock, paper, or scissor!
+A simple command-line Rock Paper Scissors game made with Python 3. Play against the computer and see who wins!
 
 🎮 Features
 
-- Play against a computer opponent.
-- Random computer choices using Python's "random" module.
-- Interactive command-line gameplay.
-- Win, lose, and tie detection.
-- Option to play multiple rounds.
-- Invalid input handling.
+- Play against the computer.
+- Computer makes random choices.
+- Detects wins, losses, and ties.
+- Play multiple rounds.
+- Handles invalid choices.
 
-🛠️ Requirements
+⚙️ Requirements
 
 - Python 3.x
 - No external libraries required.
 
-🚀 How to Run
+▶️ How to Run
 
-1. Clone this repository:
-   
-   git clone https://github.com/AarhanX-op/rock paper scissor.git
+1. Clone the repository:
 
-2. Open the project folder.
+git clone https://github.com/AarhanX-op/rock-paper-scissor.git
 
-3. Run the Python file:
-   
-   python main.py
+2. Open the project folder:
 
-📖 How to Play
+cd rock-paper-scissor
 
-1. Run the program.
-2. Enter one of these choices:
-   - "rock"
-   - "paper"
-   - "scissor"
-3. The computer will randomly select its choice.
-4. The game will announce whether you won, lost, or tied.
-5. Enter "yes" to play again or "no" to exit.
+3. Run the game:
 
-🏆 Game Rules
+python main.py
+
+🕹️ How to Play
+
+1. Run "main.py".
+2. Enter "rock", "paper", or "scissor".
+3. The computer randomly chooses its option.
+4. See whether you win, lose, or tie.
+5. Type "yes" to play again or "no" to exit.
+
+📜 Game Rules
 
 Your Choice| Opponent's Choice| Result
-Rock| Scissor| You Win
-Rock| Paper| You Lose
-Paper| Rock| You Win
-Paper| Scissor| You Lose
-Scissor| Paper| You Win
-Scissor| Rock| You Lose
+Rock| Scissor| Win
+Rock| Paper| Lose
+Paper| Rock| Win
+Paper| Scissor| Lose
+Scissor| Paper| Win
+Scissor| Rock| Lose
 Same Choice| Same Choice| Tie
 
-📂 Project Structure
+📁 Project Structure
 
-Rock-Paper-Scissors/
+rock-paper-scissor/
 │
 ├── main.py
 └── README.md
 
-🧠 Concepts Used
+🧠 Python Concepts Used
 
-This project helped me practice:
-
-- Python variables
-- "while" loops
-- "if-elif-else" statements
+- Variables
 - Lists
-- User input with "input()"
-- Random selection using "random.choice()"
-- String formatting with f-strings
+- While Loops
+- If-Elif-Else
+- User Input
+- Random Module
+- F-Strings
 
 👨‍💻 Developer
 
-Created as a beginner-friendly Python project to practice programming fundamentals.
+GitHub: "@AarhanX-op" (https://github.com/AarhanX-op)
 
 ---
 
-⭐ If you like this project, consider giving this repository a star!
+⭐ If you like this project, don't forget to star the repository!
 
-Thanks for checking out my project! ❤️
+Thanks for visiting!
